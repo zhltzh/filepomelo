@@ -18,6 +18,30 @@ export const metadata: Metadata = {
       "x-default": "/",
     },
   },
+  openGraph: {
+    type: "website",
+    siteName: "FilePomelo",
+    locale: "zh_CN",
+    title: "FilePomelo - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
+    description:
+      "FilePomelo 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
+    url: "https://compress.aixuno.com/",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "FilePomelo - 100% local file compressor",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FilePomelo - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
+    description:
+      "FilePomelo 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
+    images: ["/og-image.png"],
+  },
 };
 
 const TOOLS = [

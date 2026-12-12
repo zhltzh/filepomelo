@@ -1,10 +1,46 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const BASE = "https://compress.aixuno.com";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(BASE),
   title: "FilePomelo - 免费在线文件压缩器",
   description:
     "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
+  alternates: {
+    canonical: "/",
+    languages: {
+      "zh-CN": "/",
+      en: "/en/",
+      ja: "/ja/",
+      ko: "/ko/",
+    },
+  },
+  openGraph: {
+    type: "website",
+    siteName: "FilePomelo",
+    locale: "zh_CN",
+    title: "FilePomelo - 免费在线文件压缩器",
+    description:
+      "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
+    url: BASE,
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "FilePomelo - 100% local file compressor",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FilePomelo - 免费在线文件压缩器",
+    description:
+      "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
+    images: ["/og-image.png"],
+  },
 };
 
 const ORG_SCHEMA = {
@@ -33,8 +69,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="zh-CN">
+      <html lang="zh-CN">
       <head>
+        {/* html lang 随语言路径修正：root layout 无法读取 [locale] 段参数，用同步脚本在首帧前设置，
+            供 html[lang="ko"] 排版规则与屏幕阅读器使用 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var p=location.pathname;var l=p.indexOf('/ko/')===0?'ko':p.indexOf('/ja/')===0?'ja':p.indexOf('/en/')===0?'en':'zh';document.documentElement.lang=l;}catch(e){}})();`,
+          }}
+        />
+        {/* AIXUNO 主题初始化：必须在首帧前执行，防深色闪白 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();`,
+          }}
+        />
         {/* 性能：提前建立百度统计连接，缩短首屏第三方请求延迟 */}
         <link rel="preconnect" href="https://hm.baidu.com" />
         <link rel="dns-prefetch" href="https://hm.baidu.com" />

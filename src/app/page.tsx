@@ -41,6 +41,8 @@ const SITES = [
   { href: "https://scan.aixuno.com/", name: "Document Scan" },
   { href: "https://restore.aixuno.com/", name: "Photo Restore" },
   { href: "https://watermark.aixuno.com/", name: "Watermark Remover" },
+  { href: "https://devtools.aixuno.com/", name: "Dev Utilities" },
+  { href: "https://idphoto.aixuno.com/", name: "ID Photo Maker" },
 ];
 
 export default function RootLanding() {

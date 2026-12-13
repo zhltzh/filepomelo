@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Aixuno Compress — Free Online File Compressor",
+  title: "Free Online File Compressor — Images, PDF, Video, Audio & ZIP | Aixuno Compress",
   description:
     "Compress images, PDF, video, audio and ZIP files directly in your browser. Free, no sign-up, files never leave your device.",
   robots: { index: false, follow: true },

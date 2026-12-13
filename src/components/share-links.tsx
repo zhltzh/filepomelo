@@ -56,7 +56,7 @@ export function ShareLinks() {
 
   useEffect(() => {
     setUrl(`${window.location.origin}${window.location.pathname}`);
-    setTitle(document.title.replace(/\s*[|｜-]\s*(Aixuno Compress|FilePomelo|Aixuno)\s*$/, "").trim());
+    setTitle(document.title.replace(/\s*[|｜-]\s*(Aixuno Compress|Aixuno Compress|Aixuno)\s*$/, "").trim());
   }, []);
 
   const handleCopy = async () => {

@@ -3,7 +3,7 @@ import type { Guide } from "./types";
 export const filesToZip: Guide = {
   slug: "files-to-zip",
   toolSlug: "zip-compressor",
-  toolName: { zh: "ZIP 压缩", en: "ZIP Compressor" },
+  toolName: { zh: "ZIP 压缩", en: "ZIP Compressor", ko: "ZIP 압축" },
   datePublished: "2026-11-23",
   dateModified: "2026-11-23",
   related: ["unzip-without-software", "video-compress-too-large", "font-to-woff2"],

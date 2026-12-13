@@ -19,7 +19,7 @@ export function ContactEmail({ label, className }: { label: string; className?: 
 
   useEffect(() => {
     const address = [EMAIL_USER, EMAIL_DOMAIN].join("@");
-    setHref(`mailto:${address}?subject=${encodeURIComponent("FilePomelo 反馈")}`);
+    setHref(`mailto:${address}?subject=${encodeURIComponent("Aixuno Compress 反馈")}`);
   }, []);
 
   return (

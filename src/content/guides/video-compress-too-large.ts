@@ -3,7 +3,7 @@ import type { Guide } from "./types";
 export const videoCompressTooLarge: Guide = {
   slug: "video-compress-too-large",
   toolSlug: "video-compressor",
-  toolName: { zh: "视频压缩", en: "Video Compressor" },
+  toolName: { zh: "视频压缩", en: "Video Compressor", ko: "동영상 압축" },
   datePublished: "2026-11-23",
   dateModified: "2026-11-23",
   related: ["convert-video-to-mp4", "compress-mp3-audio", "files-to-zip"],
@@ -124,7 +124,7 @@ export const videoCompressTooLarge: Guide = {
     ],
   },
   en: {
-    title: "How to Compress a Large Video for WeChat and Email",
+    title: "How to Compress a Large Video for Email and Messaging",
     description:
       "A 4K phone clip can exceed 300MB and fail to send. Here is how bitrate, resolution and duration drive file size, and how to hit a target size in the browser.",
     summary: "Set a target size, compress locally, and send without hitting upload limits.",
@@ -177,7 +177,7 @@ export const videoCompressTooLarge: Guide = {
       {
         type: "ul",
         items: [
-          "**WeChat / QQ chat**: target 20MB with the recommended preset; it looks identical on a phone.",
+          "**WhatsApp / messaging apps**: target 20MB with the recommended preset; it looks identical on a phone.",
           "**Email attachment**: match the mailbox limit, usually 20MB. Above that, [pack files into a ZIP](/zip-compressor/) or share a link.",
           "**Lectures and screen recordings**: choose max compression; text stays sharp while the file drops by 70 percent or more.",
           "**Archive or re-editing**: keep the original untouched and use the compressed file only for sending.",
@@ -203,7 +203,7 @@ export const videoCompressTooLarge: Guide = {
       },
       {
         type: "p",
-        text: "One detail people miss: sending a video through WeChat's in-app video option lets the platform re-encode it, so neither quality nor size is under your control. Compress to your target first, then send it as a file.",
+        text: "One detail people miss: sending a video through a messaging app's built-in video option lets the platform re-encode it, so neither quality nor size is under your control. Compress to your target first, then send it as a file.",
       },
       { type: "h2", text: "Still can't send the file?" },
       {

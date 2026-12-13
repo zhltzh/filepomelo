@@ -113,7 +113,7 @@ export function ToolLayout({ tool, children, faqItems }: ToolLayoutProps) {
               __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "SoftwareApplication",
-                name: `FilePomelo ${name}`,
+                name: `Aixuno Compress ${name}`,
                 url: `${baseUrl}/${locale}/${tool.slug}`,
                 applicationCategory: "UtilitiesApplication",
                 operatingSystem: "Any",

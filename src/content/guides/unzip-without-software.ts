@@ -3,7 +3,7 @@ import type { Guide } from "./types";
 export const unzipWithoutSoftware: Guide = {
   slug: "unzip-without-software",
   toolSlug: "unzip",
-  toolName: { zh: "ZIP 解压", en: "ZIP Extractor" },
+  toolName: { zh: "ZIP 解压", en: "ZIP Extractor", ko: "ZIP 풀기" },
   datePublished: "2026-11-23",
   dateModified: "2026-11-23",
   related: ["files-to-zip", "video-compress-too-large", "compress-mp3-audio"],

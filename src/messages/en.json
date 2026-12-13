@@ -1,14 +1,14 @@
 {
   "Meta": {
-    "title": "FilePomelo - Free Online File Compressor | Images, PDF, Video & Audio",
-    "description": "FilePomelo offers completely free online file compression: images, PDF, video and audio are all compressed locally in your browser. No upload, no server, your files stay private.",
+    "title": "Aixuno Compress - Free Online File Compressor | Images, PDF, Video & Audio",
+    "description": "Aixuno Compress offers completely free online file compression: images, PDF, video and audio are all compressed locally in your browser. No upload, no server, your files stay private.",
     "keywords": "online compress,free compressor,image compressor,PDF compressor,video compressor,audio compressor,local processing"
   },
   "Header": {
     "home": "Home",
     "tools": "All Tools",
     "guides": "Guides",
-    "switchLang": "中文"
+    "switchLang": "日本語"
   },
   "Home": {
     "heroBadge": "100% Local · Files Never Uploaded",
@@ -42,7 +42,7 @@
     "privacyDesc": "All processing happens locally in your browser. Files are never uploaded. Compression engines are loaded on demand and cached locally, so repeat use needs no re-download.",
     "toolsTitle": "All Compression Tools",
     "toolsDesc": "Pick a tool to get started",
-    "whyTitle": "Why FilePomelo",
+    "whyTitle": "Why Aixuno Compress",
     "whySubtitle": "The all-in-one compressor in your browser",
     "whyLocalTitle": "100% Local",
     "whyLocalDesc": "Files never leave your device. Safe for sensitive material",
@@ -79,7 +79,7 @@
     "step3Title": "Download",
     "step3Desc": "Save files individually or grab them all as a ZIP. You control the quality.",
     "scenesKicker": "Use cases",
-    "scenesTitle": "When do you need FilePomelo?",
+    "scenesTitle": "When do you need Aixuno Compress?",
     "scene1Title": "Email attachments",
     "scene1Desc": "Shrink PDFs and photos under the size limit — no cloud drive needed.",
     "scene2Title": "Photo libraries",
@@ -99,7 +99,7 @@
     "compareKicker": "Compare",
     "compareTitle": "Why not an online compressor?",
     "compareDesc": "Most online tools upload your files to a server first. Here is the difference:",
-    "compareColUs": "FilePomelo",
+    "compareColUs": "Aixuno Compress",
     "compareColCloud": "Online compressors",
     "compareColDesktop": "Desktop software",
     "compareR1Feature": "Files leave your device",
@@ -139,12 +139,12 @@
     "ctaTitle": "Ready to shrink your files?",
     "ctaDesc": "Free · local · no sign-up. Ready in 30 seconds.",
     "ctaBtn": "Compress now",
-    "screenshotAlt": "FilePomelo interface: pick files, set quality, and compress in one click",
+    "screenshotAlt": "Aixuno Compress interface: pick files, set quality, and compress in one click",
     "screenshotCaption": "Batch selection supported; compression runs locally, nothing is uploaded."
   },
   "Tools": {
     "title": "All Tools",
-    "description": "FilePomelo provides the following file compression tools, all running locally in your browser."
+    "description": "Aixuno Compress provides the following file compression tools, all running locally in your browser."
   },
   "Tool": {
     "image": "Image Compressor",
@@ -267,7 +267,7 @@
     "maxCount": "A maximum of {count} files can be processed at once"
   },
   "Footer": {
-    "desc": "FilePomelo - free online file compressor. Everything runs locally in your browser; files are never uploaded.",
+    "desc": "Aixuno Compress - free online file compressor. Everything runs locally in your browser; files are never uploaded.",
     "tools": "Tools",
     "guides": "Guides",
     "privacy": "Privacy Policy",
@@ -318,12 +318,12 @@
     "download": "Download"
   },
   "Privacy": {
-    "metaTitle": "Privacy Policy - FilePomelo",
-    "metaDescription": "FilePomelo privacy policy: all files are processed locally in your browser and never uploaded to any server.",
+    "metaTitle": "Privacy Policy - Aixuno Compress",
+    "metaDescription": "Aixuno Compress privacy policy: all files are processed locally in your browser and never uploaded to any server.",
     "title": "Privacy Policy",
     "updated": "Last updated: September 2026",
     "s1Title": "1. Files never leave your device",
-    "s1Desc": "All compression, conversion and extraction features of FilePomelo run locally in your browser (WebAssembly / WebCodecs / Canvas). File data is never sent to any server. Closing the page destroys everything instantly.",
+    "s1Desc": "All compression, conversion and extraction features of Aixuno Compress run locally in your browser (WebAssembly / WebCodecs / Canvas). File data is never sent to any server. Closing the page destroys everything instantly.",
     "s2Title": "2. What we collect",
     "s2Desc": "This site has no accounts and does not collect file names, file contents or personal identity information. Basic aggregated usage stats (e.g. page views, referrers) may be kept to understand site usage.",
     "s3Title": "3. Cookies and tracking",

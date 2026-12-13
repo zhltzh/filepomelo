@@ -29,6 +29,8 @@ export interface ToolDefinition {
   id: string;
   /** 页面路由 slug（对应 /{slug}） */
   slug: string;
+  /** 工具中文名（用于根路径落地页等直接展示场景） */
+  name: string;
   category: ToolCategory;
   /** tailwind 渐变类，用于图标底色 */
   color: string;
@@ -89,6 +91,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "image",
     slug: "image-compressor",
+    name: "图片压缩",
     category: "image",
     color: "from-orange-400 to-rose-500",
     formats: ["jpg", "jpeg", "png", "gif", "webp", "avif", "svg"],
@@ -97,6 +100,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "pdf",
     slug: "pdf-compressor",
+    name: "PDF 压缩",
     category: "pdf",
     color: "from-red-400 to-rose-600",
     formats: ["pdf"],
@@ -105,6 +109,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "video",
     slug: "video-compressor",
+    name: "视频压缩",
     category: "video",
     color: "from-violet-500 to-fuchsia-500",
     formats: ["mp4", "mov", "mkv", "flv", "3gp", "ogv"],
@@ -113,6 +118,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "audio",
     slug: "audio-compressor",
+    name: "音频压缩",
     category: "audio",
     color: "from-emerald-400 to-teal-500",
     formats: ["mp3", "ogg", "aac", "wma"],
@@ -121,6 +127,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "zip",
     slug: "zip-compressor",
+    name: "ZIP 压缩",
     category: "zip",
     color: "from-amber-400 to-orange-500",
     formats: ["zip"],
@@ -129,6 +136,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "imageConvert",
     slug: "image-converter",
+    name: "图片格式转换",
     category: "image",
     color: "from-cyan-400 to-blue-500",
     formats: ["jpg", "jpeg", "png", "webp", "avif"],
@@ -137,6 +145,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "unzip",
     slug: "unzip",
+    name: "ZIP 解压",
     category: "zip",
     color: "from-indigo-400 to-violet-500",
     formats: ["zip"],
@@ -145,6 +154,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     id: "font",
     slug: "font-compressor",
+    name: "字体压缩",
     category: "font",
     color: "from-fuchsia-400 to-pink-500",
     formats: ["ttf", "otf"],

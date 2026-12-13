@@ -5,7 +5,7 @@ const BASE = "https://compress.aixuno.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE),
-  title: "FilePomelo - 免费在线文件压缩器",
+  title: "Aixuno Compress - 免费在线文件压缩器",
   description:
     "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
   alternates: {
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "FilePomelo",
+    siteName: "Aixuno Compress",
     locale: "zh_CN",
-    title: "FilePomelo - 免费在线文件压缩器",
+    title: "Aixuno Compress - 免费在线文件压缩器",
     description:
       "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
     url: BASE,
@@ -30,13 +30,13 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "FilePomelo - 100% local file compressor",
+        alt: "Aixuno Compress - 100% local file compressor",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FilePomelo - 免费在线文件压缩器",
+    title: "Aixuno Compress - 免费在线文件压缩器",
     description:
       "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
     images: ["/og-image.png"],
@@ -58,9 +58,21 @@ const ORG_SCHEMA = {
   sameAs: ["https://github.com/zhltzh/filepomelo"],
   subOrganization: {
     "@type": "Organization",
-    name: "FilePomelo",
+    name: "Aixuno Compress",
+    alternateName: "FilePomelo",
     url: "https://compress.aixuno.com/",
   },
+};
+
+const WEBSITE_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://compress.aixuno.com/#website",
+  name: "Aixuno Compress",
+  alternateName: "FilePomelo",
+  url: "https://compress.aixuno.com/",
+  inLanguage: ["zh-CN", "en", "ja", "ko"],
+  publisher: { "@id": "https://aixuno.com/#organization" },
 };
 
 export default function RootLayout({
@@ -84,22 +96,17 @@ export default function RootLayout({
             __html: `(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();`,
           }}
         />
-        {/* 性能：提前建立百度统计连接，缩短首屏第三方请求延迟 */}
-        <link rel="preconnect" href="https://hm.baidu.com" />
-        <link rel="dns-prefetch" href="https://hm.baidu.com" />
       </head>
       <body className="font-sans antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_SCHEMA) }}
         />
-        {children}
-        {/* 百度统计 */}
         <script
-          dangerouslySetInnerHTML={{
-            __html: `var _hmt=_hmt||[];(function(){var hm=document.createElement("script");hm.src="https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();`,
-          }}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_SCHEMA) }}
         />
+        {children}
       </body>
     </html>
   );

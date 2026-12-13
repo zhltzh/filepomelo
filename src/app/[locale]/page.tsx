@@ -60,18 +60,7 @@ export default async function HomePage({
         inLanguage: inLang,
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         isAccessibleForFree: true,
-      },
-      {
-        "@type": "Organization",
-        name: "Aixuno",
-        url: "https://aixuno.com/",
-        logo: "https://aixuno.com/apple-touch-icon.png",
-      },
-      {
-        "@type": "WebSite",
-        name: "Aixuno Compress",
-        url: `${base}/`,
-        inLanguage: ["zh-CN", "en-US"],
+        publisher: { "@id": "https://aixuno.com/#organization" },
       },
       {
         "@type": "FAQPage",

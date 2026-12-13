@@ -3,7 +3,7 @@ import type { Guide } from "./types";
 export const fontToWoff2: Guide = {
   slug: "font-to-woff2",
   toolSlug: "font-compressor",
-  toolName: { zh: "字体压缩", en: "Font Compressor" },
+  toolName: { zh: "字体压缩", en: "Font Compressor", ko: "폰트 압축" },
   datePublished: "2026-11-23",
   dateModified: "2026-11-23",
   related: ["files-to-zip", "compress-mp3-audio", "unzip-without-software"],

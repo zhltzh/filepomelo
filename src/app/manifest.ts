@@ -4,8 +4,8 @@ import { basePath } from "@/lib/base-path";
 /** PWA / 安装清单（静态导出到 /manifest.webmanifest） */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "FilePomelo - Free Online File Compressor",
-    short_name: "FilePomelo",
+    name: "Aixuno Compress - Free Online File Compressor",
+    short_name: "Aixuno Compress",
     description:
       "Compress images, PDF, video, audio and ZIP in your browser. 100% local, files never uploaded.",
     start_url: `${basePath}/zh/`,

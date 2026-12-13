@@ -7,9 +7,9 @@ import { HomeDropZone } from "@/components/home/home-drop-zone";
  * 语言切换通过显式入口（/zh/ 与 /en/）完成，不再做自动跳转。
  */
 export const metadata: Metadata = {
-  title: "FilePomelo - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
+  title: "Aixuno Compress - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
   description:
-    "FilePomelo 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
+    "Aixuno Compress 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
   alternates: {
     canonical: "/",
     languages: {
@@ -20,26 +20,26 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "FilePomelo",
+    siteName: "Aixuno Compress",
     locale: "zh_CN",
-    title: "FilePomelo - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
+    title: "Aixuno Compress - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
     description:
-      "FilePomelo 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
+      "Aixuno Compress 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
     url: "https://compress.aixuno.com/",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "FilePomelo - 100% local file compressor",
+        alt: "Aixuno Compress - 100% local file compressor",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FilePomelo - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
+    title: "Aixuno Compress - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
     description:
-      "FilePomelo 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
+      "Aixuno Compress 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
     images: ["/og-image.png"],
   },
 };
@@ -70,7 +70,7 @@ export default function RootHome() {
     <div className="flex min-h-screen flex-col bg-gradient-to-b from-gray-50 to-white">
       <header className="border-b border-gray-200 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-          <span className="text-lg font-bold text-gray-900">FilePomelo</span>
+          <span className="text-lg font-bold text-gray-900">Aixuno Compress</span>
           <nav aria-label="语言切换" className="flex items-center gap-2 text-sm">
             <span className="rounded-lg bg-primary/10 px-3 py-1.5 font-medium text-primary">中文</span>
             <Link

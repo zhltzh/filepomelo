@@ -27,8 +27,17 @@ const MARK: Record<AixunoSiteId, string> = {
 };
 
 export function SiteNetwork() {
-  const locale = useLocale() === "en" ? "en" : "zh";
-  const ariaLabel = locale === "zh" ? "Aixuno 产品线" : "Aixuno products";
+  const raw = useLocale();
+  const locale: "zh" | "en" | "ja" | "ko" =
+    raw === "en" ? "en" : raw === "ja" ? "ja" : raw === "ko" ? "ko" : "zh";
+  const ariaLabel =
+    locale === "zh"
+      ? "Aixuno 产品线"
+      : locale === "ja"
+        ? "Aixuno ツール群"
+        : locale === "ko"
+          ? "Aixuno 도구 모음"
+          : "Aixuno products";
 
   return (
     <nav aria-label={ariaLabel} className="border-b border-gray-200 bg-white">

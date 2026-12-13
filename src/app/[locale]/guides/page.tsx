@@ -18,10 +18,10 @@ export async function generateMetadata({
   params: { locale: string };
 }): Promise<Metadata> {
   const { locale } = params;
-  const ui = GUIDE_UI[locale === "en" ? "en" : "zh"];
+  const ui = GUIDE_UI[locale === "en" ? "en" : locale === "ko" ? "ko" : "zh"];
   const path = "/guides/";
   const url = `${BASE}/${locale}${path}`;
-  const title = `${ui.listTitle} — FilePomelo`;
+  const title = `${ui.listTitle} — Aixuno Compress`;
   return {
     metadataBase: new URL(BASE),
     title,
@@ -37,7 +37,7 @@ export async function generateMetadata({
     openGraph: {
       title,
       description: ui.listDesc,
-      siteName: "FilePomelo",
+      siteName: "Aixuno Compress",
       type: "website",
       locale: locale === "en" ? "en_US" : "zh_CN",
       url,
@@ -55,8 +55,11 @@ export async function generateMetadata({
 export default function GuidesPage({ params }: { params: { locale: string } }) {
   const { locale } = params;
   setRequestLocale(locale);
-  const lang = locale === "en" ? "en" : "zh";
-  const ui = GUIDE_UI[lang];
+  // 正文语言：ko 尚无翻译时回退 en；UI 文案用各自语言
+  const lang = locale === "ko" ? "en" : locale === "en" ? "en" : "zh";
+  const ui = locale === "ko" ? GUIDE_UI.ko : GUIDE_UI[lang as "zh" | "en"];
+  const toolName = (name: Record<string, string>) =>
+    locale === "ko" ? name.ko ?? name.en : name[lang];
   const listUrl = `${BASE}/${locale}/guides/`;
 
   return (
@@ -87,7 +90,7 @@ export default function GuidesPage({ params }: { params: { locale: string } }) {
                 className="flex flex-col rounded-2xl border bg-white p-5 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
               >
                 <span className="inline-flex w-fit rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
-                  {guide.toolName[lang]}
+                  {toolName(guide.toolName)}
                 </span>
                 <h2 className="mt-3 text-base font-semibold leading-6 text-gray-900">
                   {content.title}
@@ -113,7 +116,7 @@ export default function GuidesPage({ params }: { params: { locale: string } }) {
                 name: ui.listTitle,
                 description: ui.listDesc,
                 url: listUrl,
-                inLanguage: lang === "en" ? "en-US" : "zh-CN",
+                inLanguage: locale === "ko" ? "ko-KR" : lang === "en" ? "en-US" : "zh-CN",
                 hasPart: GUIDES.map((guide) => ({
                   "@type": "Article",
                   headline: guide[lang].title,

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { GUIDES, GUIDE_LIST_PATH } from "@/content/guides";
+import { routing } from "@/i18n/routing";
 
 const BASE = "https://compress.aixuno.com";
 
@@ -29,14 +30,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDE_PATHS.map((path) => ({ path, lastModified: guideLastModified, priority: 0.7 })),
   ];
   const urls: MetadataRoute.Sitemap = [];
-  for (const locale of ["zh", "en"]) {
+  for (const locale of routing.locales) {
     for (const { path, lastModified, priority } of paths) {
       urls.push({
         url: `${BASE}/${locale}${path}/`,
         lastModified,
         changeFrequency: "weekly",
         priority,
-        // 根 landing 为跳转页，不做双语 hreflang；其余路径标注 zh/en
+        // 根 landing 为跳转页，不做双语 hreflang；其余路径标注全部语言
         ...(path === ""
           ? {}
           : {
@@ -44,6 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
                 languages: {
                   "zh-CN": `${BASE}/zh${path}/`,
                   "en-US": `${BASE}/en${path}/`,
+                  "ja-JP": `${BASE}/ja${path}/`,
+                  "ko-KR": `${BASE}/ko${path}/`,
                   "x-default": `${BASE}/zh${path}/`,
                 },
               },

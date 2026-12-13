@@ -3,7 +3,7 @@ import type { Guide } from "./types";
 export const convertVideoToMp4: Guide = {
   slug: "convert-video-to-mp4",
   toolSlug: "video-compressor",
-  toolName: { zh: "视频压缩", en: "Video Compressor" },
+  toolName: { zh: "视频压缩", en: "Video Compressor", ko: "동영상 압축" },
   datePublished: "2026-11-23",
   dateModified: "2026-11-23",
   related: ["video-compress-too-large", "compress-mp3-audio", "unzip-without-software"],

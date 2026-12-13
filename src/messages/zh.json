@@ -1,7 +1,7 @@
 {
   "Meta": {
-    "title": "FilePomelo - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
-    "description": "FilePomelo 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
+    "title": "Aixuno Compress - 免费在线文件压缩器 | 图片、PDF、视频、音频本地压缩",
+    "description": "Aixuno Compress 提供完全免费的在线文件压缩工具：图片、PDF、视频、音频全部在浏览器本地压缩，无需上传服务器，保护你的文件隐私。",
     "keywords": "在线压缩,免费压缩,图片压缩,PDF压缩,视频压缩,音频压缩,本地处理"
   },
   "Header": {
@@ -42,7 +42,7 @@
     "privacyDesc": "所有处理都在你的浏览器本地完成，文件不会上传到任何服务器。压缩引擎按需加载并在本地缓存，二次使用无需重复下载。",
     "toolsTitle": "所有压缩工具",
     "toolsDesc": "选择一个工具开始压缩",
-    "whyTitle": "为什么选择 FilePomelo",
+    "whyTitle": "为什么选择 Aixuno Compress",
     "whySubtitle": "浏览器里的全能压缩工具",
     "whyLocalTitle": "100% 本地处理",
     "whyLocalDesc": "文件不上传服务器，敏感素材也放心",
@@ -79,7 +79,7 @@
     "step3Title": "一键下载",
     "step3Desc": "单独保存或打包 ZIP 一键下载，质量自由调节。",
     "scenesKicker": "使用场景",
-    "scenesTitle": "什么时候需要 FilePomelo？",
+    "scenesTitle": "什么时候需要 Aixuno Compress？",
     "scene1Title": "邮件附件超限",
     "scene1Desc": "PDF 与照片压到限额内再发送，不用再传网盘。",
     "scene2Title": "手机相册瘦身",
@@ -99,7 +99,7 @@
     "compareKicker": "方案对比",
     "compareTitle": "为什么不用云端压缩网站？",
     "compareDesc": "主流在线压缩要先把文件传到服务器。区别一目了然：",
-    "compareColUs": "FilePomelo",
+    "compareColUs": "Aixuno Compress",
     "compareColCloud": "云端压缩网站",
     "compareColDesktop": "桌面软件",
     "compareR1Feature": "文件离开设备",
@@ -139,12 +139,12 @@
     "ctaTitle": "给文件减负，现在开始",
     "ctaDesc": "免费 · 本地 · 免注册，30 秒上手。",
     "ctaBtn": "立即开始压缩",
-    "screenshotAlt": "FilePomelo 压缩界面：选择多个文件后设置压缩质量，然后一键开始压缩",
+    "screenshotAlt": "Aixuno Compress 压缩界面：选择多个文件后设置压缩质量，然后一键开始压缩",
     "screenshotCaption": "支持批量选择，压缩在浏览器本地完成，文件不会上传到服务器。"
   },
   "Tools": {
     "title": "全部工具",
-    "description": "FilePomelo 提供以下文件压缩工具，全部在浏览器本地完成。"
+    "description": "Aixuno Compress 提供以下文件压缩工具，全部在浏览器本地完成。"
   },
   "Tool": {
     "image": "图片压缩",
@@ -267,7 +267,7 @@
     "maxCount": "一次最多处理 {count} 个文件"
   },
   "Footer": {
-    "desc": "FilePomelo - 免费在线文件压缩器。所有处理均在浏览器本地完成，文件不上传服务器。",
+    "desc": "Aixuno Compress - 免费在线文件压缩器。所有处理均在浏览器本地完成，文件不上传服务器。",
     "tools": "工具",
     "guides": "教程",
     "privacy": "隐私政策",
@@ -318,12 +318,12 @@
     "download": "下载"
   },
   "Privacy": {
-    "metaTitle": "隐私政策 - FilePomelo",
-    "metaDescription": "FilePomelo 隐私政策：所有文件均在浏览器本地处理，不会上传到任何服务器。",
+    "metaTitle": "隐私政策 - Aixuno Compress",
+    "metaDescription": "Aixuno Compress 隐私政策：所有文件均在浏览器本地处理，不会上传到任何服务器。",
     "title": "隐私政策",
     "updated": "最后更新：2026 年 9 月",
     "s1Title": "1. 文件不上传，处理全在本机",
-    "s1Desc": "FilePomelo 的所有压缩、转换与解压功能都在你的浏览器本地完成（WebAssembly / WebCodecs / Canvas），文件数据不会发送到任何服务器。关闭页面即完全销毁，不产生残留。",
+    "s1Desc": "Aixuno Compress 的所有压缩、转换与解压功能都在你的浏览器本地完成（WebAssembly / WebCodecs / Canvas），文件数据不会发送到任何服务器。关闭页面即完全销毁，不产生残留。",
     "s2Title": "2. 我们收集什么",
     "s2Desc": "本站不设账号系统，不收集文件名、文件内容或个人身份信息。可能仅保留基础的访问统计（如页面浏览量、来源），用于了解站点使用情况。",
     "s3Title": "3. Cookie 与跟踪",

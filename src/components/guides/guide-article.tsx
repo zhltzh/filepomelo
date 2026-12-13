@@ -33,18 +33,36 @@ export const GUIDE_UI = {
       "Hands-on guides for video, audio, ZIP and font compression. Every step runs locally in your browser.",
     backToList: "Back to all guides",
   },
+  ko: {
+    home: "홈",
+    guides: "가이드",
+    faqTitle: "자주 묻는 질문",
+    relatedTitle: "관련 가이드",
+    allGuides: "모든 가이드 보기",
+    updated: "업데이트",
+    tool: "관련 도구",
+    listTitle: "압축·변환 가이드",
+    listDesc:
+      "동영상, 오디오, ZIP, 폰트 압축의 실전 가이드. 모든 단계가 브라우저에서 로컬로 실행됩니다.",
+    backToList: "가이드 목록으로",
+  },
 } as const;
 
 export function GuideArticle({
   guide,
   locale,
   content,
+  toolLocale,
 }: {
   guide: Guide;
   locale: GuideLocale;
   content: GuideContent;
+  /** 工具名显示语言（ko 正文回退 en 时仍可显示韩文工具名） */
+  toolLocale?: "zh" | "en" | "ko";
 }) {
   const ui = GUIDE_UI[locale];
+  const toolName = guide.toolName[toolLocale ?? locale];
+  const pageLang = toolLocale ?? locale;
   const url = `${BASE}/${locale}/guides/${guide.slug}/`;
   const listUrl = `${BASE}/${locale}/guides/`;
   const homeUrl = `${BASE}/${locale}/`;
@@ -80,7 +98,7 @@ export function GuideArticle({
             {ui.updated} {guide.dateModified}
           </span>
           <Link href={`/${guide.toolSlug}/`} className="font-medium text-primary hover:underline">
-            {ui.tool}: {guide.toolName[locale]}
+            {ui.tool}: {toolName}
           </Link>
         </div>
 
@@ -156,8 +174,8 @@ export function GuideArticle({
                 image: [`${BASE}/og-image.png`],
                 datePublished: guide.datePublished,
                 dateModified: guide.dateModified,
-                inLanguage: locale === "en" ? "en-US" : "zh-CN",
-                author: { "@type": "Organization", name: "FilePomelo", url: BASE },
+                inLanguage: pageLang === "ko" ? "ko-KR" : pageLang === "en" ? "en-US" : "zh-CN",
+                author: { "@type": "Organization", name: "Aixuno Compress", url: BASE },
                 publisher: {
                   "@type": "Organization",
                   name: "Aixuno",

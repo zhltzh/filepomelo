@@ -25,7 +25,7 @@ export async function generateMetadata({
   const content = guideContent(guide, locale);
   const path = `/guides/${guide.slug}/`;
   const url = `${BASE}/${locale}${path}`;
-  const title = `${content.title} | FilePomelo`;
+  const title = `${content.title} | Aixuno Compress`;
   return {
     metadataBase: new URL(BASE),
     title,
@@ -35,15 +35,17 @@ export async function generateMetadata({
       languages: {
         "zh-CN": `${BASE}/zh${path}`,
         "en-US": `${BASE}/en${path}`,
+        "ja-JP": `${BASE}/ja${path}`,
+        "ko-KR": `${BASE}/ko${path}`,
         "x-default": `${BASE}/zh${path}`,
       },
     },
     openGraph: {
       title,
       description: content.description,
-      siteName: "FilePomelo",
+      siteName: "Aixuno Compress",
       type: "article",
-      locale: locale === "en" ? "en_US" : "zh_CN",
+      locale: locale === "zh" ? "zh_CN" : locale === "ja" ? "ja_JP" : locale === "ko" ? "ko_KR" : "en_US",
       url,
       images: [{ url: `${BASE}/og-image.png`, width: 1200, height: 630, alt: content.title }],
     },
@@ -65,7 +67,15 @@ export default function GuideDetailPage({
   setRequestLocale(locale);
   const guide = getGuide(slug);
   if (!guide) notFound();
-  const lang = locale === "en" ? "en" : "zh";
+  // ko 正文尚未翻译时回退英文（韩国用户对英文的可读性远高于中文）
+  const lang: "zh" | "en" = locale === "ko" ? "en" : locale === "en" ? "en" : "zh";
 
-  return <GuideArticle guide={guide} locale={lang} content={guide[lang]} />;
+  return (
+    <GuideArticle
+      guide={guide}
+      locale={lang}
+      content={guide[lang]}
+      toolLocale={locale === "ko" ? "ko" : lang}
+    />
+  );
 }

@@ -13,7 +13,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "Tool" });
   const base = "https://compress.aixuno.com";
   const path = "/pdf-compressor/";
-  const title = `${t("pdf")} — FilePomelo`;
+  const title = `${t("pdf")} — Aixuno Compress`;
   const description = t("pdfDesc");
   return {
     metadataBase: new URL(base),
@@ -30,9 +30,9 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      siteName: "FilePomelo",
+      siteName: "Aixuno Compress",
       type: "website",
-      locale: locale === "zh" ? "zh_CN" : "en_US",
+      locale: locale === "zh" ? "zh_CN" : locale === "ja" ? "ja_JP" : locale === "ko" ? "ko_KR" : "en_US",
       url: `${base}/${locale}${path}`,
       images: [{ url: `${base}/og-image.png`, width: 1200, height: 630, alt: title }],
     },

@@ -2,6 +2,7 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
+  darkMode: ["class", '[data-theme="dark"]'],
   theme: {
     extend: {
       colors: {
@@ -13,8 +14,37 @@ const config: Config = {
           DEFAULT: "hsl(210 40% 96.1%)",
           foreground: "hsl(222.2 47.4% 11.2%)",
         },
+        // AIXUNO shared tokens (var-driven; light/dark switch automatic).
+        // See aixuno-design/tailwind-theme.json. Use for new components;
+        // existing hardcoded Tailwind colors migrate during P4.
+        ink: {
+          DEFAULT: "var(--ink)",
+          soft: "var(--ink-soft)",
+        },
+        paper: "var(--paper)",
+        surface: {
+          DEFAULT: "var(--surface)",
+          raised: "var(--surface-raised)",
+        },
+        line: {
+          DEFAULT: "var(--border)",
+          strong: "var(--border-strong)",
+        },
+        accent: {
+          DEFAULT: "var(--accent)",
+          soft: "var(--accent-soft)",
+        },
+      },
+      borderRadius: {
+        card: "12px",
+        btn: "8px",
+        input: "8px",
+        badge: "999px",
       },
       boxShadow: {
+        sm: "var(--shadow-sm)",
+        hover: "var(--shadow-hover)",
+        overlay: "var(--shadow-overlay)",
         soft: "0 10px 34px -8px rgba(37, 99, 235, 0.16)",
         card: "0 1px 2px rgba(16,24,40,.04), 0 8px 24px -12px rgba(16,24,40,.12)",
       },

@@ -32,6 +32,8 @@ export async function generateMetadata({
       languages: {
         "zh-CN": `${base}/zh/`,
         "en-US": `${base}/en/`,
+        "ja-JP": `${base}/ja/`,
+        "ko-KR": `${base}/ko/`,
         "x-default": `${base}/zh/`,
       },
     },
@@ -40,14 +42,14 @@ export async function generateMetadata({
       description: t("description"),
       siteName: "Aixuno Compress",
       type: "website",
-      locale: locale === "zh" ? "zh_CN" : "en_US",
+      locale: locale === "zh" ? "zh_CN" : locale === "ja" ? "ja_JP" : locale === "ko" ? "ko_KR" : "en_US",
       url,
       images: [
         {
           url: `${base}/og-image.png`,
           width: 1200,
           height: 630,
-          alt: "FilePomelo - 100% local file compressor",
+          alt: "Aixuno Compress - 100% local file compressor",
         },
       ],
     },

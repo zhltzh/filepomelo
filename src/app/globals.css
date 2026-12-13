@@ -1,3 +1,5 @@
+@import "../styles/aixuno-ui.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -34,6 +36,26 @@
   body {
     @apply bg-white text-gray-900;
   }
+}
+
+/* 日本語タイポグラフィ: 日本語システムフォント（ヒラギノ・游ゴシック・メイリオ）。
+   中国語字形 (Noto Sans SC / PingFang SC) で漢字が描画されるのを防ぐ */
+html[lang="ja"] body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+  overflow-wrap: break-word;
+  line-height: 1.75;
+}
+
+/* 한국어 타이포그래피: 한국어 시스템 폰트 + 어절 단위 줄바꿈(keep-all) */
+html[lang="ko"] body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Nanum Gothic", ui-sans-serif, system-ui, sans-serif;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.7;
+}
+html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3 {
+  word-break: keep-all;
+  line-height: 1.45;
 }
 
 /* ---- FilePomelo 改版动画（滚动入场 + 演示卡） ---- */

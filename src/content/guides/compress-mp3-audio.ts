@@ -3,7 +3,7 @@ import type { Guide } from "./types";
 export const compressMp3Audio: Guide = {
   slug: "compress-mp3-audio",
   toolSlug: "audio-compressor",
-  toolName: { zh: "音频压缩", en: "Audio Compressor" },
+  toolName: { zh: "音频压缩", en: "Audio Compressor", ko: "오디오 압축" },
   datePublished: "2026-11-23",
   dateModified: "2026-11-23",
   related: ["video-compress-too-large", "convert-video-to-mp4", "files-to-zip"],

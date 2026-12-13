@@ -179,7 +179,7 @@ export function GuideArticle({
                 publisher: {
                   "@type": "Organization",
                   name: "Aixuno",
-                  logo: { "@type": "ImageObject", url: "https://aixuno.com/apple-touch-icon.png" },
+                  logo: { "@type": "ImageObject", url: "https://md.aixuno.com/apple-touch-icon.png" },
                 },
               },
               {

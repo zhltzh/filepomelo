@@ -46,12 +46,12 @@ export const metadata: Metadata = {
 const ORG_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://aixuno.com/#organization",
+  "@id": "https://md.aixuno.com/#organization",
   name: "Aixuno",
-  url: "https://aixuno.com/",
+  url: "https://md.aixuno.com/",
   logo: {
     "@type": "ImageObject",
-    url: "https://aixuno.com/apple-touch-icon.png",
+    url: "https://md.aixuno.com/apple-touch-icon.png",
     width: 180,
     height: 180,
   },
@@ -72,7 +72,7 @@ const WEBSITE_SCHEMA = {
   alternateName: "FilePomelo",
   url: "https://compress.aixuno.com/",
   inLanguage: ["zh-CN", "en", "ja", "ko"],
-  publisher: { "@id": "https://aixuno.com/#organization" },
+  publisher: { "@id": "https://md.aixuno.com/#organization" },
 };
 
 export default function RootLayout({

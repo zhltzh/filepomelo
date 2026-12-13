@@ -60,7 +60,7 @@ export default async function HomePage({
         inLanguage: inLang,
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         isAccessibleForFree: true,
-        publisher: { "@id": "https://aixuno.com/#organization" },
+        publisher: { "@id": "https://md.aixuno.com/#organization" },
       },
       {
         "@type": "FAQPage",

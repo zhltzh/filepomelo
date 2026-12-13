@@ -1,4 +1,4 @@
-export type AixunoSiteId = "markdown" | "image" | "compress" | "pdf" | "bg" | "scan" | "idphoto" | "restore" | "watermark";
+export type AixunoSiteId = "markdown" | "image" | "compress" | "pdf" | "bg" | "scan" | "idphoto" | "restore" | "watermark" | "devtools";
 
 export type AixunoSite = {
   id: AixunoSiteId;
@@ -17,6 +17,7 @@ export const AIXUNO_SITES: AixunoSite[] = [
   { id: "idphoto", href: "https://idphoto.aixuno.com/", label: { zh: "证件照制作", en: "ID Photo Maker", ja: "証明写真", ko: "증명사진 제작" } },
   { id: "restore", href: "https://restore.aixuno.com/", label: { zh: "老照片修复", en: "Photo Restore", ja: "古い写真の修復", ko: "옛날사진 복원" } },
   { id: "watermark", href: "https://watermark.aixuno.com/", label: { zh: "视频去水印", en: "Watermark Remover", ja: "動画の透かし除去", ko: "영상 워터마크 제거" } },
+  { id: "devtools", href: "https://devtools.aixuno.com/", label: { zh: "效率工具箱", en: "Devtools", ja: "効率ツールボックス", ko: "효율 도구상자" } },
 ];
 
 export const CURRENT_SITE: AixunoSiteId = "compress";

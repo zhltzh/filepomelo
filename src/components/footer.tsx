@@ -5,23 +5,13 @@ import { ShareLinks } from "@/components/share-links";
 import { ContactEmail } from "@/components/contact-email";
 
 const SITES = [
-<<<<<<< HEAD
-  { href: "https://aixuno.com/", label: { zh: "Markdown 转换", en: "Markdown" } },
-  { href: "https://image.aixuno.com/", label: { zh: "Pixkit 图片批量处理", en: "Pixkit Images" } },
-  { href: "https://pdf.aixuno.com/", label: { zh: "PDF 工具", en: "PDF Tools" } },
-  { href: "https://bg.aixuno.com/", label: { zh: "AI 抠图", en: "AI Cutout" } },
-  { href: "https://scan.aixuno.com/", label: { zh: "文档扫描", en: "Document Scan" } },
-  { href: "https://restore.aixuno.com/", label: { zh: "老照片修复", en: "Photo Restore" } },
-  { href: "https://watermark.aixuno.com/", label: { zh: "视频去水印", en: "Watermark Remover" } },
-=======
   { href: "https://aixuno.com/", label: { zh: "Markdown 转换", en: "Markdown", ja: "Markdown 変換" } },
-  { href: "https://image.aixuno.com/", label: { zh: "Pixkit 图片", en: "Pixkit Images", ja: "Pixkit 画像" } },
+  { href: "https://image.aixuno.com/", label: { zh: "Pixkit 图片批量处理", en: "Pixkit Images", ja: "Pixkit 画像" } },
   { href: "https://pdf.aixuno.com/", label: { zh: "PDF 工具", en: "PDF Tools", ja: "PDF ツール" } },
   { href: "https://bg.aixuno.com/", label: { zh: "AI 抠图", en: "AI Cutout", ja: "AI 背景除去" } },
   { href: "https://scan.aixuno.com/", label: { zh: "文档扫描", en: "Document Scan", ja: "書類スキャン" } },
   { href: "https://restore.aixuno.com/", label: { zh: "老照片修复", en: "Photo Restore", ja: "古い写真の修復" } },
   { href: "https://watermark.aixuno.com/", label: { zh: "视频去水印", en: "Watermark Remover", ja: "動画の透かし除去" } },
->>>>>>> 0c4e57c (feat(brand/seo): rebrand FilePomelo→Aixuno Compress sitewide (alternateName keeps legacy entity link); site-level Organization+WebSite JSON-LD, FAQPage stays page-level; drop baidu analytics; regenerate brand og-image; merge in-progress ja/ko i18n; IndexNow auto-ping)
 ];
 
 export function Footer() {

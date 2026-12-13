@@ -10,8 +10,10 @@ const SITES = [
   { href: "https://pdf.aixuno.com/", label: { zh: "PDF 工具", en: "PDF Tools", ja: "PDF ツール" } },
   { href: "https://bg.aixuno.com/", label: { zh: "AI 抠图", en: "AI Cutout", ja: "AI 背景除去" } },
   { href: "https://scan.aixuno.com/", label: { zh: "文档扫描", en: "Document Scan", ja: "書類スキャン" } },
+  { href: "https://idphoto.aixuno.com/", label: { zh: "证件照制作", en: "ID Photo", ja: "証明写真" } },
   { href: "https://restore.aixuno.com/", label: { zh: "老照片修复", en: "Photo Restore", ja: "古い写真の修復" } },
   { href: "https://watermark.aixuno.com/", label: { zh: "视频去水印", en: "Watermark Remover", ja: "動画の透かし除去" } },
+  { href: "https://devtools.aixuno.com/", label: { zh: "效率工具箱", en: "Devtools", ja: "効率ツールボックス" } },
 ];
 
 export function Footer() {

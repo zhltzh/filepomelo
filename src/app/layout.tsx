@@ -81,7 +81,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-      <html lang="zh-CN">
+      <html lang="en">
       <head>
         {/* html lang 随语言路径修正：root layout 无法读取 [locale] 段参数，用同步脚本在首帧前设置，
             供 html[lang="ko"] 排版规则与屏幕阅读器使用 */}

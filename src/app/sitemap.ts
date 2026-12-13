@@ -37,20 +37,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified,
         changeFrequency: "weekly",
         priority,
-        // 根 landing 为跳转页，不做双语 hreflang；其余路径标注全部语言
-        ...(path === ""
-          ? {}
-          : {
-              alternates: {
-                languages: {
-                  "zh-CN": `${BASE}/zh${path}/`,
-                  "en-US": `${BASE}/en${path}/`,
-                  "ja-JP": `${BASE}/ja${path}/`,
-                  "ko-KR": `${BASE}/ko${path}/`,
-                  "x-default": `${BASE}/zh${path}/`,
-                },
-              },
-            }),
+        alternates: {
+          languages: {
+            "zh-CN": `${BASE}/zh${path}/`,
+            "en-US": `${BASE}/en${path}/`,
+            "ja-JP": `${BASE}/ja${path}/`,
+            "ko-KR": `${BASE}/ko${path}/`,
+            "x-default": `${BASE}/en${path}/`,
+          },
+        },
       });
     }
   }

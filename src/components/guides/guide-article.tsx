@@ -58,10 +58,10 @@ export function GuideArticle({
   locale: GuideLocale;
   content: GuideContent;
   /** 工具名显示语言（ko 正文回退 en 时仍可显示韩文工具名） */
-  toolLocale?: "zh" | "en" | "ko";
+  toolLocale?: "zh" | "en" | "ko" | "ja";
 }) {
   const ui = GUIDE_UI[locale];
-  const toolName = guide.toolName[toolLocale ?? locale];
+  const toolName = guide.toolName[(toolLocale ?? locale) as "zh" | "en" | "ko"] ?? guide.toolName.en;
   const pageLang = toolLocale ?? locale;
   const url = `${BASE}/${locale}/guides/${guide.slug}/`;
   const listUrl = `${BASE}/${locale}/guides/`;
@@ -174,7 +174,7 @@ export function GuideArticle({
                 image: [`${BASE}/og-image.png`],
                 datePublished: guide.datePublished,
                 dateModified: guide.dateModified,
-                inLanguage: pageLang === "ko" ? "ko-KR" : pageLang === "en" ? "en-US" : "zh-CN",
+                inLanguage: pageLang === "ko" ? "ko-KR" : pageLang === "ja" ? "ja-JP" : pageLang === "en" ? "en-US" : "zh-CN",
                 author: { "@type": "Organization", name: "Aixuno Compress", url: BASE },
                 publisher: {
                   "@type": "Organization",

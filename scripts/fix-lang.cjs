@@ -5,7 +5,7 @@ const fs = require('fs')
 const path = require('path')
 
 const ROOT = path.resolve(__dirname, '..', 'out')
-const LANGS = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR' }
+const LANGS = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', fr: 'fr-FR', de: 'de-DE' }
 let fixed = 0
 
 function walk(dir, fn) {

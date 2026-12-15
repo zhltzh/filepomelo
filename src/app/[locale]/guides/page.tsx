@@ -25,7 +25,11 @@ export async function generateMetadata({
         ? GUIDE_UI.ko
         : locale === "ja"
           ? GUIDE_UI.ja
-          : GUIDE_UI.zh;
+          : locale === "fr"
+            ? GUIDE_UI.fr
+            : locale === "de"
+              ? GUIDE_UI.de
+              : GUIDE_UI.zh;
   const path = "/guides/";
   const url = `${BASE}/${locale}${path}`;
   const title = `${ui.listTitle} — Aixuno Compress`;
@@ -40,6 +44,8 @@ export async function generateMetadata({
         "en-US": `${BASE}/en${path}`,
         "ja-JP": `${BASE}/ja${path}`,
         "ko-KR": `${BASE}/ko${path}`,
+        "fr-FR": `${BASE}/fr${path}`,
+        "de-DE": `${BASE}/de${path}`,
         "x-default": `${BASE}/zh${path}`,
       },
     },
@@ -48,7 +54,12 @@ export async function generateMetadata({
       description: ui.listDesc,
       siteName: "Aixuno Compress",
       type: "website",
-      locale: locale === "en" ? "en_US" : locale === "ja" ? "ja_JP" : locale === "ko" ? "ko_KR" : "zh_CN",
+      locale:
+        locale === "en" ? "en_US" :
+        locale === "ja" ? "ja_JP" :
+        locale === "ko" ? "ko_KR" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "zh_CN",
       url,
       images: [{ url: `${BASE}/og-image.png`, width: 1200, height: 630, alt: title }],
     },
@@ -64,16 +75,33 @@ export async function generateMetadata({
 export default function GuidesPage({ params }: { params: { locale: string } }) {
   const { locale } = params;
   setRequestLocale(locale);
-  // 正文语言：ja/ko 尚无翻译时回退 en（与文章页一致）；UI 文案用各自语言
-  const lang = locale === "ko" || locale === "ja" ? "en" : locale === "en" ? "en" : "zh";
+  // 正文语言：ja/ko/fr/de 尚无翻译时回退 en（与文章页一致）；UI 文案用各自语言
+  const lang =
+    locale === "ko" || locale === "ja" || locale === "fr" || locale === "de"
+      ? "en"
+      : locale === "en"
+        ? "en"
+        : "zh";
   const ui =
     locale === "ko"
       ? GUIDE_UI.ko
       : locale === "ja"
         ? GUIDE_UI.ja
-        : GUIDE_UI[lang as "zh" | "en"];
+        : locale === "fr"
+          ? GUIDE_UI.fr
+          : locale === "de"
+            ? GUIDE_UI.de
+            : GUIDE_UI[lang as "zh" | "en"];
   const toolName = (name: Record<string, string>) =>
-    locale === "ko" ? name.ko ?? name.en : locale === "ja" ? name.ja ?? name.en : name[lang];
+    locale === "ko"
+      ? name.ko ?? name.en
+      : locale === "ja"
+        ? name.ja ?? name.en
+        : locale === "fr"
+          ? name.fr ?? name.en
+          : locale === "de"
+            ? name.de ?? name.en
+            : name[lang];
   const listUrl = `${BASE}/${locale}/guides/`;
 
   return (
@@ -130,7 +158,12 @@ export default function GuidesPage({ params }: { params: { locale: string } }) {
                 name: ui.listTitle,
                 description: ui.listDesc,
                 url: listUrl,
-                inLanguage: locale === "ko" ? "ko-KR" : locale === "ja" ? "ja-JP" : lang === "en" ? "en-US" : "zh-CN",
+                inLanguage:
+                  locale === "ko" ? "ko-KR" :
+                  locale === "ja" ? "ja-JP" :
+                  locale === "fr" ? "fr-FR" :
+                  locale === "de" ? "de-DE" :
+                  lang === "en" ? "en-US" : "zh-CN",
                 hasPart: GUIDES.map((guide) => ({
                   "@type": "Article",
                   headline: guide[lang].title,

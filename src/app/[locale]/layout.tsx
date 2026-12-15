@@ -28,14 +28,16 @@ export async function generateMetadata({
     description: t("description"),
     keywords: [t("keywords")],
     alternates: {
-      canonical: url,
-      languages: {
-        "zh-CN": `${base}/zh/`,
-        "en-US": `${base}/en/`,
-        "ja-JP": `${base}/ja/`,
-        "ko-KR": `${base}/ko/`,
-        "x-default": `${base}/zh/`,
-      },
+  canonical: url,
+  languages: {
+  "zh-CN": `${base}/zh/`,
+  "en-US": `${base}/en/`,
+  "ja-JP": `${base}/ja/`,
+  "ko-KR": `${base}/ko/`,
+  "fr-FR": `${base}/fr/`,
+  "de-DE": `${base}/de/`,
+  "x-default": `${base}/zh/`,
+  },
     },
     openGraph: {
       title: t("title"),

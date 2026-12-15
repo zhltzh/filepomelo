@@ -9,13 +9,15 @@ export const metadata: Metadata = {
   description:
     "纯浏览器端运行的全格式文件压缩工具站：图片、PDF、视频、音频本地压缩，文件不上传服务器。",
   alternates: {
-    canonical: "/",
-    languages: {
-      "zh-CN": "/",
-      en: "/en/",
-      ja: "/ja/",
-      ko: "/ko/",
-    },
+  canonical: "/",
+  languages: {
+  "zh-CN": "/",
+  en: "/en/",
+  ja: "/ja/",
+  ko: "/ko/",
+  fr: "/fr/",
+  de: "/de/",
+  },
   },
   openGraph: {
     type: "website",

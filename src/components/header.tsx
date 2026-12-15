@@ -11,7 +11,7 @@ export function Header() {
   const router = useRouter();
 
   const switchLocale = () => {
-    const cycle: Record<string, string> = { zh: "en", en: "ja", ja: "ko", ko: "zh" };
+    const cycle: Record<string, string> = { zh: "en", en: "ja", ja: "ko", ko: "fr", fr: "de", de: "zh" };
     const next = cycle[locale] ?? "en";
     router.replace(pathname, { locale: next });
   };

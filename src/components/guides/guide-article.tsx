@@ -46,6 +46,32 @@ export const GUIDE_UI = {
       "動画、音声、ZIP、フォント圧縮の実践ガイド集。すべてのステップはブラウザ内でローカル実行、アップロード不要で、無料ツールでそのまま解決できます。",
     backToList: "ガイド一覧に戻る",
   },
+  fr: {
+    home: "Accueil",
+    guides: "Guides",
+    faqTitle: "Questions fréquentes",
+    relatedTitle: "Guides associés",
+    allGuides: "Voir tous les guides",
+    updated: "Mis à jour",
+    tool: "Outil associé",
+    listTitle: "Guides de compression",
+    listDesc:
+      "Guides pratiques pour compresser et convertir vidéos, audio, ZIP et polices. Chaque étape s’exécute dans votre navigateur, localement.",
+    backToList: "Retour aux guides",
+  },
+  de: {
+    home: "Start",
+    guides: "Anleitungen",
+    faqTitle: "Häufige Fragen",
+    relatedTitle: "Verwandte Anleitungen",
+    allGuides: "Alle Anleitungen ansehen",
+    updated: "Aktualisiert",
+    tool: "Passendes Tool",
+    listTitle: "Komprimierungs-Anleitungen",
+    listDesc:
+      "Praktische Anleitungen zum Komprimieren und Konvertieren von Video, Audio, ZIP und Schriftarten. Jeder Schritt läuft lokal im Browser.",
+    backToList: "Zurück zu den Anleitungen",
+  },
   ko: {
     home: "홈",
     guides: "가이드",
@@ -71,10 +97,10 @@ export function GuideArticle({
   locale: GuideLocale;
   content: GuideContent;
   /** 工具名显示语言（ko 正文回退 en 时仍可显示韩文工具名） */
-  toolLocale?: "zh" | "en" | "ko" | "ja";
+  toolLocale?: "zh" | "en" | "ko" | "ja" | "fr" | "de";
 }) {
   const ui = GUIDE_UI[locale];
-  const toolName = guide.toolName[(toolLocale ?? locale) as "zh" | "en" | "ko"] ?? guide.toolName.en;
+  const toolName = guide.toolName[(toolLocale ?? locale) as "zh" | "en" | "ko" | "ja" | "fr" | "de"] ?? guide.toolName.en;
   const pageLang = toolLocale ?? locale;
   const url = `${BASE}/${locale}/guides/${guide.slug}/`;
   const listUrl = `${BASE}/${locale}/guides/`;

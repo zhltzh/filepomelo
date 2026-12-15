@@ -37,15 +37,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified,
         changeFrequency: "weekly",
         priority,
-        alternates: {
-          languages: {
-            "zh-CN": `${BASE}/zh${path}/`,
-            "en-US": `${BASE}/en${path}/`,
-            "ja-JP": `${BASE}/ja${path}/`,
-            "ko-KR": `${BASE}/ko${path}/`,
-            "x-default": `${BASE}/en${path}/`,
-          },
+      alternates: {
+        languages: {
+          "zh-CN": `${BASE}/zh${path}/`,
+          "en-US": `${BASE}/en${path}/`,
+          "ja-JP": `${BASE}/ja${path}/`,
+          "ko-KR": `${BASE}/ko${path}/`,
+          "fr-FR": `${BASE}/fr${path}/`,
+          "de-DE": `${BASE}/de${path}/`,
+          "x-default": `${BASE}/en${path}/`,
         },
+      },
       });
     }
   }

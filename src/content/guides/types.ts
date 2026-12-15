@@ -24,8 +24,8 @@ export interface Guide {
   slug: string;
   /** 对应站内工具的路由 slug */
   toolSlug: string;
-  /** 工具名三语（ko 正文未翻译时 UI 仍显示韩文工具名） */
-  toolName: Record<"zh" | "en" | "ko", string>;
+  /** 工具名多语（未翻译语言回退英文工具名） */
+  toolName: Partial<Record<"zh" | "en" | "ko" | "ja" | "fr" | "de", string>> & Record<"zh" | "en", string>;
   datePublished: string;
   dateModified: string;
   /** 相关教程 slug，必须存在于 GUIDES，避免死链 */

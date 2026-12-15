@@ -26,6 +26,10 @@ export async function generateMetadata({
       languages: {
         "zh-CN": `${base}/zh/privacy/`,
         "en-US": `${base}/en/privacy/`,
+        "ja-JP": `${base}/ja/privacy/`,
+        "ko-KR": `${base}/ko/privacy/`,
+        "fr-FR": `${base}/fr/privacy/`,
+        "de-DE": `${base}/de/privacy/`,
         "x-default": `${base}/zh/privacy/`,
       },
     },

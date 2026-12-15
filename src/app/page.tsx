@@ -53,7 +53,7 @@ export default function RootLanding() {
       </noscript>
       <script
         dangerouslySetInnerHTML={{
-          __html: `(function(){try{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"];for(var i=0;i<ls.length;i++){var l=String(ls[i]||"").toLowerCase();if(l.indexOf("zh")===0){location.replace("/zh/");return}if(l.indexOf("ja")===0){location.replace("/ja/");return}if(l.indexOf("ko")===0){location.replace("/ko/");return}}location.replace("/en/")}catch(e){location.replace("/en/")}})();`,
+          __html: `(function(){try{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"];for(var i=0;i<ls.length;i++){var l=String(ls[i]||"").toLowerCase();if(l.indexOf("zh")===0){location.replace("/zh/");return}if(l.indexOf("ja")===0){location.replace("/ja/");return}if(l.indexOf("ko")===0){location.replace("/ko/");return}if(l.indexOf("fr")===0){location.replace("/fr/");return}if(l.indexOf("de")===0){location.replace("/de/");return}}location.replace("/en/")}catch(e){location.replace("/en/")}})();`,
         }}
       />
       <header className="border-b border-gray-200 bg-white">

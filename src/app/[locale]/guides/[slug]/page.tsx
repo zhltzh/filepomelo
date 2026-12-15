@@ -37,6 +37,8 @@ export async function generateMetadata({
         "en-US": `${BASE}/en${path}`,
         "ja-JP": `${BASE}/ja${path}`,
         "ko-KR": `${BASE}/ko${path}`,
+        "fr-FR": `${BASE}/fr${path}`,
+        "de-DE": `${BASE}/de${path}`,
         "x-default": `${BASE}/zh${path}`,
       },
     },
@@ -45,7 +47,12 @@ export async function generateMetadata({
       description: content.description,
       siteName: "Aixuno Compress",
       type: "article",
-      locale: locale === "zh" ? "zh_CN" : locale === "ja" ? "ja_JP" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ja" ? "ja_JP" :
+        locale === "ko" ? "ko_KR" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url,
       images: [{ url: `${BASE}/og-image.png`, width: 1200, height: 630, alt: content.title }],
     },
@@ -67,7 +74,7 @@ export default function GuideDetailPage({
   setRequestLocale(locale);
   const guide = getGuide(slug);
   if (!guide) notFound();
-  // ja/ko 正文尚未翻译：回退英文（日本/韩国用户对英文的可读性远高于中文），
+  // ja/ko/fr/de 正文尚未翻译：回退英文（这些用户对英文的可读性远高于中文），
   // 与 guideContent 的标题/描述回退保持一致
   const lang: "zh" | "en" = locale === "zh" ? "zh" : "en";
 
@@ -76,7 +83,12 @@ export default function GuideDetailPage({
       guide={guide}
       locale={lang}
       content={guide[lang]}
-      toolLocale={locale === "ko" ? "ko" : locale === "ja" ? "ja" : lang}
+      toolLocale={
+        locale === "ko" ? "ko" :
+        locale === "ja" ? "ja" :
+        locale === "fr" ? "fr" :
+        locale === "de" ? "de" : lang
+      }
     />
   );
 }

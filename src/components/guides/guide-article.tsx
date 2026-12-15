@@ -33,6 +33,19 @@ export const GUIDE_UI = {
       "Hands-on guides for video, audio, ZIP and font compression. Every step runs locally in your browser.",
     backToList: "Back to all guides",
   },
+  ja: {
+    home: "ホーム",
+    guides: "ガイド",
+    faqTitle: "よくある質問",
+    relatedTitle: "関連ガイド",
+    allGuides: "すべてのガイドを見る",
+    updated: "更新日",
+    tool: "関連ツール",
+    listTitle: "圧縮・変換ガイド",
+    listDesc:
+      "動画、音声、ZIP、フォント圧縮の実践ガイド。すべてのステップはブラウザ内でローカルに実行されます。",
+    backToList: "ガイド一覧に戻る",
+  },
   ko: {
     home: "홈",
     guides: "가이드",

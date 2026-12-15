@@ -25,7 +25,7 @@ export async function generateMetadata({
   const content = guideContent(guide, locale);
   const path = `/guides/${guide.slug}/`;
   const url = `${BASE}/${locale}${path}`;
-  const title = `${content.title} | Aixuno Compress`;
+  const title = `${content.title} | Aixuno`;
   return {
     metadataBase: new URL(BASE),
     title,

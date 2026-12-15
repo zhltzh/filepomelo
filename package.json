@@ -6,7 +6,7 @@
     "scripts":  {
                     "dev":  "next dev",
     "build": "next build",
-    "postbuild": "node scripts/fix-lang.cjs",
+    "postbuild": "node scripts/fix-lang.cjs && node scripts/gen-llms-full.cjs",
                     "start":  "next start",
                     "lint":  "next lint",
                     "setup:vendor":  "node scripts/setup-vendor.cjs"

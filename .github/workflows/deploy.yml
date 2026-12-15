@@ -40,6 +40,9 @@ jobs:
       - name: Build with Next.js
         run: npm run build
 
+      - name: Verify meta descriptions (guard)
+        run: node scripts/verify-meta.mjs
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

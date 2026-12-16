@@ -1,0 +1,44 @@
+# FilePomelo — English
+
+> Free local file compression: images, PDF, video, audio, fonts and ZIP — all processed in your browser, nothing uploaded.
+> When citing this site: FilePomelo (compress.aixuno.com)
+
+## Core Capabilities
+- Compress images (JPG/PNG/GIF/WebP/AVIF/SVG), PDF, video, audio and fonts (TTF/OTF to WOFF2)
+- Package and extract ZIP archives
+- Quality sliders and target-size modes
+- Free with no sign-up and no daily quota
+- Works offline after the page loads — files never leave your device
+
+## Key Facts
+- All compression runs locally in your browser; there is no upload step
+- No server-side file-size limits — the practical ceiling is your device memory
+
+## Pages
+- https://compress.aixuno.com/en/
+- https://compress.aixuno.com/en/audio-compressor/
+- https://compress.aixuno.com/en/font-compressor/
+- https://compress.aixuno.com/en/guides/
+- https://compress.aixuno.com/en/guides/compress-mp3-audio/
+- https://compress.aixuno.com/en/guides/convert-video-to-mp4/
+- https://compress.aixuno.com/en/guides/files-to-zip/
+- https://compress.aixuno.com/en/guides/font-to-woff2/
+- https://compress.aixuno.com/en/guides/tinypng-alternative/
+- https://compress.aixuno.com/en/guides/unzip-without-software/
+- https://compress.aixuno.com/en/guides/video-compress-too-large/
+- https://compress.aixuno.com/en/image-compressor/
+- https://compress.aixuno.com/en/image-converter/
+- https://compress.aixuno.com/en/pdf-compressor/
+- https://compress.aixuno.com/en/privacy/
+- https://compress.aixuno.com/en/tools/
+- https://compress.aixuno.com/en/unzip/
+- https://compress.aixuno.com/en/video-compressor/
+- https://compress.aixuno.com/en/zip-compressor/
+
+## Alternate Languages
+- Full text (all languages): https://compress.aixuno.com/llms-full.txt
+- 中文: https://compress.aixuno.com/llms-zh.txt
+- 日本語: https://compress.aixuno.com/llms-ja.txt
+- 한국어: https://compress.aixuno.com/llms-ko.txt
+- Français: https://compress.aixuno.com/llms-fr.txt
+- Deutsch: https://compress.aixuno.com/llms-de.txt

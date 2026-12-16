@@ -87,8 +87,22 @@ export default async function LocaleLayout({
   // 显式传入 messages，保证 Client 组件（DropZone/ToolCard 等）在静态导出下也能拿到翻译
   const messages = await getMessages();
 
+  const orgSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://aixuno.com/#organization",
+    name: "Aixuno",
+    url: "https://aixuno.com/",
+    sameAs: ["https://github.com/zhltzh"],
+    subOrganization: { "@type": "Organization", name: "FilePomelo", url: "https://compress.aixuno.com/" },
+  };
+
   return (
     <NextIntlClientProvider messages={messages}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+      />
       <ChunkReloadGuard />
       <div className="flex min-h-screen flex-col">
         <SiteNetwork />

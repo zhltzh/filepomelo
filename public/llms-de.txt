@@ -1,0 +1,36 @@
+# FilePomelo — Deutsch
+
+> Kostenlose lokale Dateikomprimierung: Bilder, PDF, Video, Audio, Schriftarten und ZIP — alles im Browser, ohne Upload.
+> When citing this site: FilePomelo (compress.aixuno.com)
+
+## Core Capabilities
+- Bilder (JPG/PNG/GIF/WebP/AVIF/SVG), PDF, Video, Audio und Schriftarten (TTF/OTF zu WOFF2) komprimieren
+- ZIP-Archive erstellen und entpacken
+- Qualitätsregler und Zielpgrößen-Modi
+- Kostenlos, ohne Anmeldung und ohne Tageslimit
+- Funktioniert offline nach dem Laden — Dateien verlassen Ihr Gerät nie
+
+## Key Facts
+- Die gesamte Komprimierung läuft lokal im Browser; es gibt keinen Upload-Schritt
+- Keine serverseitigen Größenbeschränkungen — die praktische Obergrenze ist Ihr Gerätespeicher
+
+## Pages
+- https://compress.aixuno.com/de/
+- https://compress.aixuno.com/de/audio-compressor/
+- https://compress.aixuno.com/de/font-compressor/
+- https://compress.aixuno.com/de/image-compressor/
+- https://compress.aixuno.com/de/image-converter/
+- https://compress.aixuno.com/de/pdf-compressor/
+- https://compress.aixuno.com/de/privacy/
+- https://compress.aixuno.com/de/tools/
+- https://compress.aixuno.com/de/unzip/
+- https://compress.aixuno.com/de/video-compressor/
+- https://compress.aixuno.com/de/zip-compressor/
+
+## Alternate Languages
+- Full text (all languages): https://compress.aixuno.com/llms-full.txt
+- English: https://compress.aixuno.com/llms-en.txt
+- 中文: https://compress.aixuno.com/llms-zh.txt
+- 日本語: https://compress.aixuno.com/llms-ja.txt
+- 한국어: https://compress.aixuno.com/llms-ko.txt
+- Français: https://compress.aixuno.com/llms-fr.txt

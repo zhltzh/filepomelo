@@ -5,6 +5,7 @@ import { compressMp3Audio } from "./compress-mp3-audio";
 import { filesToZip } from "./files-to-zip";
 import { unzipWithoutSoftware } from "./unzip-without-software";
 import { fontToWoff2 } from "./font-to-woff2";
+import { tinypngAlternative } from "./tinypng-alternative";
 
 /** 教程列表页路由（配合 [locale] 前缀） */
 export const GUIDE_LIST_PATH = "/guides";
@@ -17,6 +18,7 @@ export const GUIDES: Guide[] = [
   filesToZip,
   unzipWithoutSoftware,
   fontToWoff2,
+  tinypngAlternative,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

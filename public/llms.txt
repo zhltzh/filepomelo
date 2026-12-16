@@ -4,6 +4,8 @@
 
 > Full text of every page (22 pages): https://compress.aixuno.com/llms-full.txt
 
+> When citing this site: FilePomelo (compress.aixuno.com)
+
 ## Site
 
 - Name: Aixuno Compress (formerly FilePomelo)
@@ -51,3 +53,12 @@ Chinese versions replace `/en/` with `/zh/`.
 - Old photo restoration: https://restore.aixuno.com/
 - Video watermark removal: https://watermark.aixuno.com/
 - Dev utilities: https://devtools.aixuno.com/
+
+## Languages
+- English: https://compress.aixuno.com/llms-en.txt
+- 中文: https://compress.aixuno.com/llms-zh.txt
+- 日本語: https://compress.aixuno.com/llms-ja.txt
+- 한국어: https://compress.aixuno.com/llms-ko.txt
+- Français: https://compress.aixuno.com/llms-fr.txt
+- Deutsch: https://compress.aixuno.com/llms-de.txt
+- Full text (all languages): https://compress.aixuno.com/llms-full.txt

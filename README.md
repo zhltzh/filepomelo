@@ -1,4 +1,6 @@
-# FilePomelo
+﻿# FilePomelo
+
+> **Live: https://compress.aixuno.com/** — Free local file compressor: images, PDF, video, audio, fonts and ZIP, batch processing in the browser, nothing uploaded. Part of the [Aixuno](https://aixuno.com/) tool family.
 
 纯浏览器端运行的全格式文件压缩工具站。文件不上传服务器（隐私卖点），GitHub Pages 免费托管。
 
@@ -71,3 +73,4 @@ npm run build          # 构建（静态导出到 out/）
 - `src/components/tools/` — 工具页布局（SEO 骨架复用）
 - `src/lib/engines/` — 压缩引擎实现（P1 为桩，P2+ 逐个接入）
 - `scripts/setup-vendor.cjs` — wasm 静态资源复制
+

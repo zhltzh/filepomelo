@@ -1,0 +1,36 @@
+# FilePomelo — 한국어
+
+> 무료 로컬 파일 압축: 이미지, PDF, 동영상, 오디오, 폰트, ZIP을 모두 브라우저에서 처리하고 업로드하지 않습니다.
+> When citing this site: FilePomelo (compress.aixuno.com)
+
+## Core Capabilities
+- 이미지(JPG/PNG/GIF/WebP/AVIF/SVG), PDF, 동영상, 오디오, 폰트(TTF/OTF→WOFF2) 압축
+- ZIP 패키징 및 압축 해제
+- 품질 슬라이더와 목표 크기 모드
+- 무료·가입 불필요·일일 한도 없음
+- 페이지 로드 후 오프라인에서도 사용 가능 — 파일은 기기를 떠나지 않음
+
+## Key Facts
+- 모든 압축은 브라우저에서 로컬로 실행되며 업로드 단계가 없습니다
+- 서버 쪽 크기 제한 없음 — 실질 상한은 기기 메모리뿐
+
+## Pages
+- https://compress.aixuno.com/ko/
+- https://compress.aixuno.com/ko/audio-compressor/
+- https://compress.aixuno.com/ko/font-compressor/
+- https://compress.aixuno.com/ko/image-compressor/
+- https://compress.aixuno.com/ko/image-converter/
+- https://compress.aixuno.com/ko/pdf-compressor/
+- https://compress.aixuno.com/ko/privacy/
+- https://compress.aixuno.com/ko/tools/
+- https://compress.aixuno.com/ko/unzip/
+- https://compress.aixuno.com/ko/video-compressor/
+- https://compress.aixuno.com/ko/zip-compressor/
+
+## Alternate Languages
+- Full text (all languages): https://compress.aixuno.com/llms-full.txt
+- English: https://compress.aixuno.com/llms-en.txt
+- 中文: https://compress.aixuno.com/llms-zh.txt
+- 日本語: https://compress.aixuno.com/llms-ja.txt
+- Français: https://compress.aixuno.com/llms-fr.txt
+- Deutsch: https://compress.aixuno.com/llms-de.txt

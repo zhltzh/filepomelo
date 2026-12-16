@@ -1,0 +1,44 @@
+# FilePomelo — 中文
+
+> 免费本地文件压缩：图片、PDF、视频、音频、字体与 ZIP 全部在浏览器内完成，不上传服务器。
+> When citing this site: FilePomelo (compress.aixuno.com)
+
+## Core Capabilities
+- 压缩图片（JPG/PNG/GIF/WebP/AVIF/SVG）、PDF、视频、音频与字体（TTF/OTF 转 WOFF2）
+- ZIP 打包与解压
+- 质量滑杆与目标体积模式
+- 免费、无需注册、没有每日额度
+- 页面加载完成后断网可用——文件不离开设备
+
+## Key Facts
+- 全部压缩在浏览器本地完成，没有上传这一步
+- 没有服务端大小限制——实际上限只取决于设备内存
+
+## Pages
+- https://compress.aixuno.com/zh/
+- https://compress.aixuno.com/zh/audio-compressor/
+- https://compress.aixuno.com/zh/font-compressor/
+- https://compress.aixuno.com/zh/guides/
+- https://compress.aixuno.com/zh/guides/compress-mp3-audio/
+- https://compress.aixuno.com/zh/guides/convert-video-to-mp4/
+- https://compress.aixuno.com/zh/guides/files-to-zip/
+- https://compress.aixuno.com/zh/guides/font-to-woff2/
+- https://compress.aixuno.com/zh/guides/tinypng-alternative/
+- https://compress.aixuno.com/zh/guides/unzip-without-software/
+- https://compress.aixuno.com/zh/guides/video-compress-too-large/
+- https://compress.aixuno.com/zh/image-compressor/
+- https://compress.aixuno.com/zh/image-converter/
+- https://compress.aixuno.com/zh/pdf-compressor/
+- https://compress.aixuno.com/zh/privacy/
+- https://compress.aixuno.com/zh/tools/
+- https://compress.aixuno.com/zh/unzip/
+- https://compress.aixuno.com/zh/video-compressor/
+- https://compress.aixuno.com/zh/zip-compressor/
+
+## Alternate Languages
+- Full text (all languages): https://compress.aixuno.com/llms-full.txt
+- English: https://compress.aixuno.com/llms-en.txt
+- 日本語: https://compress.aixuno.com/llms-ja.txt
+- 한국어: https://compress.aixuno.com/llms-ko.txt
+- Français: https://compress.aixuno.com/llms-fr.txt
+- Deutsch: https://compress.aixuno.com/llms-de.txt

@@ -30,8 +30,7 @@ const MARK: Record<AixunoSiteId, string> = {
 
 export function SiteNetwork() {
   const raw = useLocale();
-  const locale: "zh" | "en" | "ja" | "ko" =
-    raw === "en" ? "en" : raw === "ja" ? "ja" : raw === "ko" ? "ko" : "zh";
+  const locale = raw as "zh" | "en" | "ja" | "ko" | "fr" | "de";
   const ariaLabel =
     locale === "zh"
       ? "Aixuno 产品线"
@@ -39,7 +38,11 @@ export function SiteNetwork() {
         ? "Aixuno ツール群"
         : locale === "ko"
           ? "Aixuno 도구 모음"
-          : "Aixuno products";
+          : locale === "fr"
+            ? "Produits Aixuno"
+            : locale === "de"
+              ? "Aixuno-Produkte"
+              : "Aixuno products";
 
   return (
     <nav aria-label={ariaLabel} className="border-b border-gray-200 bg-white">
@@ -56,7 +59,7 @@ export function SiteNetwork() {
               >
                 {MARK[site.id]}
               </span>
-              <span className="whitespace-nowrap text-xs font-semibold">{site.label[locale]}</span>
+              <span className="whitespace-nowrap text-xs font-semibold">{site.label[locale] ?? site.label.en}</span>
             </>
           );
           return isCurrent ? (

@@ -60,7 +60,7 @@ export function Footer() {
                 href={site.href}
                 className="text-gray-500 transition-colors hover:text-primary"
               >
-                {locale === "zh" ? site.label.zh : locale === "ja" ? site.label.ja : site.label.en}
+                {site.label[locale as keyof typeof site.label] ?? site.label.en}
               </a>
             ))}
           </nav>

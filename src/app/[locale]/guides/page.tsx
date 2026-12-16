@@ -39,13 +39,10 @@ export async function generateMetadata({
     description: ui.listDesc,
     alternates: {
       canonical: url,
+      // Guide content is fully translated in en/zh only (see [slug]/page.tsx).
       languages: {
         "zh-CN": `${BASE}/zh${path}`,
         "en-US": `${BASE}/en${path}`,
-        "ja-JP": `${BASE}/ja${path}`,
-        "ko-KR": `${BASE}/ko${path}`,
-        "fr-FR": `${BASE}/fr${path}`,
-        "de-DE": `${BASE}/de${path}`,
         "x-default": `${BASE}/zh${path}`,
       },
     },

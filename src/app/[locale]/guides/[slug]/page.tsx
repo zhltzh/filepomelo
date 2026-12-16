@@ -32,13 +32,12 @@ export async function generateMetadata({
     description: content.description,
     alternates: {
       canonical: url,
+      // Guide articles are fully translated in en/zh only; ja/ko/fr/de
+      // render the English body under a localized URL. Do not declare
+      // hreflang for pages whose visible content is another language.
       languages: {
         "zh-CN": `${BASE}/zh${path}`,
         "en-US": `${BASE}/en${path}`,
-        "ja-JP": `${BASE}/ja${path}`,
-        "ko-KR": `${BASE}/ko${path}`,
-        "fr-FR": `${BASE}/fr${path}`,
-        "de-DE": `${BASE}/de${path}`,
         "x-default": `${BASE}/zh${path}`,
       },
     },

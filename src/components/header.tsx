@@ -1,20 +1,23 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { Languages } from "lucide-react";
+
+const LANG_OPTIONS = [
+  { id: "zh", label: "中文" },
+  { id: "en", label: "EN" },
+  { id: "ja", label: "日本語" },
+  { id: "ko", label: "한국어" },
+  { id: "fr", label: "Français" },
+  { id: "de", label: "Deutsch" },
+] as const;
 
 export function Header() {
   const t = useTranslations("Header");
   const locale = useLocale();
   const pathname = usePathname();
-  const router = useRouter();
-
-  const switchLocale = () => {
-    const cycle: Record<string, string> = { zh: "en", en: "ja", ja: "ko", ko: "fr", fr: "de", de: "zh" };
-    const next = cycle[locale] ?? "en";
-    router.replace(pathname, { locale: next });
-  };
+  const current = LANG_OPTIONS.find((l) => l.id === locale) ?? LANG_OPTIONS[1];
 
   return (
     <header className="sticky top-0 z-40 border-b bg-white/80 backdrop-blur-sm">
@@ -45,13 +48,42 @@ export function Header() {
           >
             {t("guides")}
           </Link>
-          <button
-            onClick={switchLocale}
-            className="ml-2 flex items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-gray-600 transition-colors hover:border-primary hover:bg-primary/5 hover:text-primary"
-          >
-            <Languages className="h-3.5 w-3.5" />
-            {t("switchLang")}
-          </button>
+          {/* 下拉式语言切换（对齐主站 aixuno.com） */}
+          <div className="group relative ml-2">
+            <button
+              type="button"
+              aria-haspopup="true"
+              className="flex items-center gap-1.5 rounded-lg border border-gray-200 bg-white px-3 py-2 text-[13.5px] font-semibold text-gray-700 transition-colors hover:border-primary hover:text-primary"
+            >
+              <Languages className="h-3.5 w-3.5" />
+              {current.label}
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" className="h-3 w-3">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            <div className="invisible absolute right-0 top-[calc(100%+8px)] z-50 min-w-[150px] rounded-xl border border-gray-200 bg-white p-1.5 opacity-0 shadow-[0_12px_32px_rgba(0,0,0,0.14)] transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+              {LANG_OPTIONS.map((l) =>
+                l.id === locale ? (
+                  <span
+                    key={l.id}
+                    aria-current="true"
+                    className="block cursor-default rounded-lg bg-primary/10 px-3 py-2 text-[13.5px] font-bold text-primary"
+                  >
+                    {l.label}
+                  </span>
+                ) : (
+                  <Link
+                    key={l.id}
+                    href={pathname}
+                    locale={l.id}
+                    className="block rounded-lg px-3 py-2 text-[13.5px] font-medium text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-900"
+                  >
+                    {l.label}
+                  </Link>
+                ),
+              )}
+            </div>
+          </div>
         </nav>
       </div>
     </header>
